@@ -91,6 +91,7 @@ jobs:
     permissions:
       contents: read
       packages: write
+      id-token: write # cosign keyless attestation of the SBOM
 
     steps:
       - run: '[[ "${{ needs.main.outputs.success }}" == "true" ]]'
