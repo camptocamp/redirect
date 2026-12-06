@@ -446,14 +446,14 @@ virtualenv = ["virtualenv (>=20.36.1)"]
 
 [[package]]
 name = "c2casgiutils"
-version = "0.14.0"
+version = "0.15.0"
 description = "Common utilities for Camptocamp ASGI applications"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "c2casgiutils-0.14.0-py3-none-any.whl", hash = "sha256:164bc2291d281da7f0379b9c1d5868a9f41135c6a8b05a9424306ea04fab2fa1"},
-    {file = "c2casgiutils-0.14.0.tar.gz", hash = "sha256:7f5d3a272a3348103b4c88acb09b6a312fc1fb480aa89361b0dba676e2d37705"},
+    {file = "c2casgiutils-0.15.0-py3-none-any.whl", hash = "sha256:c86dabab9afc7f3fbcbaef490d9f66f5329e42f4e12c9db1bdeae36c7827ae97"},
+    {file = "c2casgiutils-0.15.0.tar.gz", hash = "sha256:e3679fa5b8c210ecd7c6918f74eb451ea0f37677c812172c50fea802851c9632"},
 ]
 
 [package.dependencies]
@@ -461,19 +461,17 @@ aiofile = "*"
 aiohttp = "*"
 anyio = "*"
 prometheus-client = "*"
-prometheus-fastapi-instrumentator = "*"
 pydantic-settings = "*"
 pyjwt = "*"
 pyyaml = "*"
 redis = "*"
-sentry-sdk = {version = "*", extras = ["fastapi"]}
 
 [package.extras]
 alembic = ["alembic", "sqlalchemy"]
-all = ["alembic", "fastapi[standard]", "prometheus-fastapi-instrumentator", "sentry-sdk[fastapi]", "sqlalchemy"]
+all = ["alembic", "fastapi[standard]", "prometheus-fastapi-instrumentator", "sentry-sdk[fastapi] (>=3,<4)", "sqlalchemy"]
 fastapi = ["fastapi[standard]"]
 prometheus = ["prometheus-fastapi-instrumentator"]
-sentry = ["sentry-sdk[fastapi]"]
+sentry = ["sentry-sdk[fastapi] (>=3,<4)"]
 sqlalchemy = ["sqlalchemy"]
 
 [[package]]
@@ -3352,4 +3350,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<3.15"
-content-hash = "1153cb3be34eee5d8ab8847113b7d3f29873902a920887c0127d56be7eb041ca"
+content-hash = "673670fabe8300a0c1db72a31ac542bb2bfd10ddba5991bb538854a28dc446fa"
