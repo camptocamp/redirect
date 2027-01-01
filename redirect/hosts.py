@@ -1,4 +1,4 @@
-# Copyright (c) 2022-2026, Camptocamp SA
+# Copyright (c) 2022-2027, Camptocamp SA
 
 """Allowed hosts management."""
 
