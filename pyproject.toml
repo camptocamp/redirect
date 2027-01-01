@@ -21,15 +21,15 @@ version = "0.0.0"
 
 [tool.poetry.dependencies]
 python = ">=3.11,<3.15"
-fastapi = "0.165.0"
-uvicorn = "0.54.0"
+fastapi = "0.168.4"
+uvicorn = "0.58.0"
 c2casgiutils = "0.15.0"
-pydantic-settings = "2.16.3"
+pydantic-settings = "2.16.4"
 certifi = "2026.11.20"
-html-sanitizer = "2.7.0"
-prometheus-client = "0.26.0"
-prometheus-fastapi-instrumentator = "8.1.0"
-sentry-sdk = "3.0.1"
+html-sanitizer = "2.8.0"
+prometheus-client = "0.27.0"
+prometheus-fastapi-instrumentator = "8.1.1"
+sentry-sdk = "3.1.0"
 anyio = "4.16.0"
 jinja2 = "3.1.6"
 
@@ -40,7 +40,7 @@ pytest = "9.2.0"
 pytest-asyncio = "1.5.0"
 prospector-profile-utils = "1.27.0"
 types-pyyaml = "6.0.12.20260518"
-httpx = "0.28.1"
+httpx = "0.29.0"
 ruff = "0.17.6"
 pylint = "4.1.4"
 
@@ -86,5 +86,5 @@ requires-python = ">=3.11"
 dependencies = ["fastapi", "uvicorn", "c2casgiutils", "pydantic-settings", "certifi", "html-sanitizer", "types-pyyaml==6.0.12.20260518", "prometheus-client", "prometheus-fastapi-instrumentator", "sentry-sdk", "anyio", "jinja2"]
 
 [build-system]
-requires = ["poetry-core==2.5.0", "poetry-dynamic-versioning[plugin]==1.10.1"]
+requires = ["poetry-core==2.5.0", "poetry-dynamic-versioning[plugin]==1.10.2"]
 build-backend = "poetry.core.masonry.api"
